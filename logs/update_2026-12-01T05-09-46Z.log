@@ -1,0 +1,23 @@
+2026-12-01T05:09:46Z INFO Logging to /tmp/logs/update_2026-12-01T05-09-46Z.log.
+2026-12-01T05:09:46Z INFO Update valid-nwb-file-to-cophenetic-index (base directory /tmp).
+2026-12-01T05:09:48Z INFO Processing 17 items (222797 already recorded).
+2026-12-01T05:09:49Z INFO [1/17] 24218c69-aeef-4bdc-8b36-65987e2bb6f2: cophenetic index 3036; 1.1 s; peak memory 208 MiB.
+2026-12-01T05:09:52Z INFO [2/17] 2435e599-66bd-4a08-b1c0-4a97335a4851: cophenetic index 1257; 3.3 s; peak memory 208 MiB.
+2026-12-01T05:09:53Z INFO [3/17] 24a69bb1-704f-4c17-8ac6-56bd39f52a76: cophenetic index 3087; 0.7 s; peak memory 208 MiB.
+2026-12-01T05:09:56Z INFO [4/17] 24acbb1f-51d1-4835-8a69-f993b07b0784: cophenetic index 2138; 2.4 s; peak memory 208 MiB.
+2026-12-01T05:09:56Z INFO [5/17] 24b075d2-5bc7-4720-a6da-a96b02cd651a: cophenetic index 3036; 0.8 s; peak memory 208 MiB.
+2026-12-01T05:09:59Z INFO [6/17] 24c8c473-5ac5-4f69-9b7a-da073a67474f: cophenetic index 2667; 2.8 s; peak memory 208 MiB.
+2026-12-01T05:10:02Z INFO [7/17] 24e0dc84-f9b3-4e0b-babb-0f22cf065ea2: cophenetic index 2225; 3.3 s; peak memory 208 MiB.
+2026-12-01T05:10:03Z INFO [8/17] 24f7e603-30ab-4ea1-8c7f-e8a31b508ff8: cophenetic index 3119; 0.7 s; peak memory 208 MiB.
+2026-12-01T05:10:04Z INFO [9/17] 24fa4cc2-e1c4-47f0-8a6a-22c23976fa05: cophenetic index 3119; 0.8 s; peak memory 208 MiB.
+2026-12-01T05:10:05Z INFO [10/17] 252650ba-6ce7-4c81-92a4-6aaa67b1e5b7: cophenetic index 3087; 0.8 s; peak memory 208 MiB.
+2026-12-01T05:10:06Z INFO [11/17] 255cc593-2b11-4cca-99b8-821df814f031: cophenetic index 3119; 0.8 s; peak memory 208 MiB.
+2026-12-01T05:10:07Z INFO [12/17] 257a53a6-f1e6-4768-9c1a-e1b73c6a8849: cophenetic index 3119; 1.0 s; peak memory 208 MiB.
+2026-12-01T05:10:07Z INFO [13/17] 2598773f-f966-483d-b373-b5346317c484: cophenetic index 3036; 0.7 s; peak memory 208 MiB.
+2026-12-01T05:10:08Z INFO [14/17] 25d286a3-273e-486c-ba1a-6ae2a7e1f937: cophenetic index 3036; 0.8 s; peak memory 208 MiB.
+2026-12-01T05:10:12Z INFO [15/17] 26077cb0-7351-4e58-8e5c-b548f7d3d929: cophenetic index 5237; 3.8 s; peak memory 208 MiB.
+2026-12-01T05:10:13Z INFO [16/17] 26148caa-f3e7-4991-ad0b-9b5033f8d9b2: cophenetic index 892; 1.3 s; peak memory 208 MiB.
+2026-12-01T05:10:14Z INFO [17/17] 263ca8da-a60f-4fd1-a806-e1fef2712b18: cophenetic index 3036; 1.0 s; peak memory 208 MiB.
+2026-12-01T05:10:15Z INFO Wrote 222814 records to /tmp/derivatives/valid_nwb_file_to_cophenetic_index.zarr (17 new, 0 failed) in 0.4 min (peak memory 251 MiB).
+2026-12-01T05:10:15Z INFO Batch summary: considered=17 new=17 failed=0 left=0 stopped=none
+2026-12-01T05:10:15Z INFO Progress: 222,748 of 222,748 candidates recorded (100.0%).
