@@ -1,0 +1,18 @@
+2026-12-08T20:55:21Z INFO Logging to /tmp/logs/update_2026-12-08T20-55-21Z.log.
+2026-12-08T20:55:21Z INFO Update valid-nwb-file-to-cophenetic-index (base directory /tmp).
+2026-12-08T20:55:24Z INFO Processing 6 items (227455 already recorded).
+2026-12-08T20:55:24Z WARNING 1fce6136-8c26-42bc-b539-99a3700e6737: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-08T20:55:24Z WARNING [1/6] 1fce6136-8c26-42bc-b539-99a3700e6737: leaving unrecorded for a later run to retry.
+2026-12-08T20:55:24Z WARNING 22098eed-4a09-493e-a6fe-329a30eeb7a5: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-08T20:55:24Z WARNING [2/6] 22098eed-4a09-493e-a6fe-329a30eeb7a5: leaving unrecorded for a later run to retry.
+2026-12-08T20:55:25Z WARNING 283be484-5448-4041-9ba4-7dbe78786c68: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-08T20:55:25Z WARNING [3/6] 283be484-5448-4041-9ba4-7dbe78786c68: leaving unrecorded for a later run to retry.
+2026-12-08T20:55:25Z WARNING 29a8a7f0-91f8-4eeb-bdb5-0f4be81d8ccc: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-08T20:55:25Z WARNING [4/6] 29a8a7f0-91f8-4eeb-bdb5-0f4be81d8ccc: leaving unrecorded for a later run to retry.
+2026-12-08T20:55:25Z WARNING 2b15f4ba-02a3-4b27-8a5b-9f138ab573b4: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-08T20:55:25Z WARNING [5/6] 2b15f4ba-02a3-4b27-8a5b-9f138ab573b4: leaving unrecorded for a later run to retry.
+2026-12-08T20:55:25Z WARNING 2f0c6b0f-dc77-4f99-8291-40182bb7c33d: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-08T20:55:25Z WARNING [6/6] 2f0c6b0f-dc77-4f99-8291-40182bb7c33d: leaving unrecorded for a later run to retry.
+2026-12-08T20:55:26Z INFO Wrote 227455 records to /tmp/derivatives/valid_nwb_file_to_cophenetic_index.zarr (0 new, 6 failed) in 0.0 min (peak memory 242 MiB).
+2026-12-08T20:55:26Z INFO Batch summary: considered=6 new=0 failed=6 left=0 stopped=none
+2026-12-08T20:55:26Z INFO Progress: 227,429 of 227,435 candidates recorded (100.0%).
