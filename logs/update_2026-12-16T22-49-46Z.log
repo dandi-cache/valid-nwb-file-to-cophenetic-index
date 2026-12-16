@@ -1,0 +1,100 @@
+2026-12-16T22:49:46Z INFO Logging to /tmp/logs/update_2026-12-16T22-49-46Z.log.
+2026-12-16T22:49:46Z INFO Update valid-nwb-file-to-cophenetic-index (base directory /tmp).
+2026-12-16T22:49:48Z INFO Processing 64 items (242284 already recorded).
+2026-12-16T22:49:49Z INFO [1/64] 017b8ca5-3e74-4eff-aa10-d749dcd1772a: cophenetic index 734; 0.7 s; peak memory 213 MiB.
+2026-12-16T22:49:50Z INFO [2/64] 08138c0e-1c6f-4c05-99b7-b5b7aaa6bedc: cophenetic index 862; 0.6 s; peak memory 213 MiB.
+2026-12-16T22:49:50Z INFO [3/64] 09b4b49e-2bd1-4adc-9c7e-3cf3b20be8ce: cophenetic index 734; 0.7 s; peak memory 213 MiB.
+2026-12-16T22:49:51Z INFO [4/64] 0af432d1-954a-4280-8f97-43507042fbe1: cophenetic index 3054; 1.3 s; peak memory 213 MiB.
+2026-12-16T22:49:52Z INFO [5/64] 10b45afb-f5d1-43d3-8631-c2cfa40ac202: cophenetic index 718; 0.6 s; peak memory 213 MiB.
+2026-12-16T22:49:53Z INFO [6/64] 18a8a498-2ac4-453f-b90d-95b8155f906f: cophenetic index 860; 0.6 s; peak memory 213 MiB.
+2026-12-16T22:49:53Z WARNING 1fce6136-8c26-42bc-b539-99a3700e6737: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:49:53Z WARNING [7/64] 1fce6136-8c26-42bc-b539-99a3700e6737: leaving unrecorded for a later run to retry.
+2026-12-16T22:49:53Z WARNING 22098eed-4a09-493e-a6fe-329a30eeb7a5: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:49:53Z WARNING [8/64] 22098eed-4a09-493e-a6fe-329a30eeb7a5: leaving unrecorded for a later run to retry.
+2026-12-16T22:49:54Z INFO [9/64] 254a2200-6714-4f64-a9f6-34be811633ac: cophenetic index 754; 0.7 s; peak memory 213 MiB.
+2026-12-16T22:49:54Z WARNING 283be484-5448-4041-9ba4-7dbe78786c68: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:49:54Z WARNING [10/64] 283be484-5448-4041-9ba4-7dbe78786c68: leaving unrecorded for a later run to retry.
+2026-12-16T22:49:55Z INFO [11/64] 285620a7-ba96-42e7-a1d0-33447a7917fe: cophenetic index 716; 0.7 s; peak memory 213 MiB.
+2026-12-16T22:49:55Z WARNING 29a8a7f0-91f8-4eeb-bdb5-0f4be81d8ccc: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:49:55Z WARNING [12/64] 29a8a7f0-91f8-4eeb-bdb5-0f4be81d8ccc: leaving unrecorded for a later run to retry.
+2026-12-16T22:49:56Z INFO [13/64] 29e03036-4e12-483e-acbe-cb38c0d03ce1: cophenetic index 754; 0.7 s; peak memory 213 MiB.
+2026-12-16T22:49:56Z WARNING 2b15f4ba-02a3-4b27-8a5b-9f138ab573b4: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:49:56Z WARNING [14/64] 2b15f4ba-02a3-4b27-8a5b-9f138ab573b4: leaving unrecorded for a later run to retry.
+2026-12-16T22:49:56Z WARNING 2f0c6b0f-dc77-4f99-8291-40182bb7c33d: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:49:56Z WARNING [15/64] 2f0c6b0f-dc77-4f99-8291-40182bb7c33d: leaving unrecorded for a later run to retry.
+2026-12-16T22:49:57Z INFO [16/64] 48634768-0168-4b3b-b506-c77d929d9af2: cophenetic index 716; 0.6 s; peak memory 213 MiB.
+2026-12-16T22:49:57Z INFO [17/64] 4cf11471-26d2-4fc2-8fe3-5a3100fc5568: cophenetic index 860; 0.6 s; peak memory 213 MiB.
+2026-12-16T22:49:57Z WARNING 4e1d297f-0b59-4c5f-9921-b6f2ae43fbb2: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:49:57Z WARNING [18/64] 4e1d297f-0b59-4c5f-9921-b6f2ae43fbb2: leaving unrecorded for a later run to retry.
+2026-12-16T22:49:57Z WARNING 50735875-8d6c-4f03-b56b-42edee43966a: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:49:57Z WARNING [19/64] 50735875-8d6c-4f03-b56b-42edee43966a: leaving unrecorded for a later run to retry.
+2026-12-16T22:49:58Z WARNING 55b0eaf2-97db-4e54-945c-6bea7d076ea8: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:49:58Z WARNING [20/64] 55b0eaf2-97db-4e54-945c-6bea7d076ea8: leaving unrecorded for a later run to retry.
+2026-12-16T22:49:58Z WARNING 5634113c-8845-466b-b1c9-37dd0916b27a: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:49:58Z WARNING [21/64] 5634113c-8845-466b-b1c9-37dd0916b27a: leaving unrecorded for a later run to retry.
+2026-12-16T22:49:58Z WARNING 57e4de6d-eb83-4c12-82b8-69fb1e719360: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:49:58Z WARNING [22/64] 57e4de6d-eb83-4c12-82b8-69fb1e719360: leaving unrecorded for a later run to retry.
+2026-12-16T22:49:58Z WARNING 5d4e8cb2-4078-47fa-aca2-f92dc34bf0f4: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:49:58Z WARNING [23/64] 5d4e8cb2-4078-47fa-aca2-f92dc34bf0f4: leaving unrecorded for a later run to retry.
+2026-12-16T22:49:58Z WARNING 60dc0d83-557a-45c0-a5a6-0fd8ffdcb98d: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:49:58Z WARNING [24/64] 60dc0d83-557a-45c0-a5a6-0fd8ffdcb98d: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:00Z INFO [25/64] 690e4d3b-5ac1-474a-ad47-3255a463098d: cophenetic index 3054; 1.3 s; peak memory 213 MiB.
+2026-12-16T22:50:00Z WARNING 69cbf770-dc57-4e25-9ec8-23f3158ad140: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:50:00Z WARNING [26/64] 69cbf770-dc57-4e25-9ec8-23f3158ad140: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:00Z WARNING 6f3233b0-6acd-4502-a111-a33014d9b031: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:50:00Z WARNING [27/64] 6f3233b0-6acd-4502-a111-a33014d9b031: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:01Z INFO [28/64] 7135a711-f14a-476c-903c-c804a0898d28: cophenetic index 754; 0.6 s; peak memory 213 MiB.
+2026-12-16T22:50:02Z INFO [29/64] 73aecadc-a6d4-47d2-a61d-04d3476c8a5a: cophenetic index 3054; 1.2 s; peak memory 213 MiB.
+2026-12-16T22:50:03Z INFO [30/64] 7bf37696-8e3c-4069-b162-884680f11665: cophenetic index 3054; 1.1 s; peak memory 213 MiB.
+2026-12-16T22:50:03Z WARNING 7ef5205b-aa9f-48a4-b8ae-0210a454ea13: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:50:03Z WARNING [31/64] 7ef5205b-aa9f-48a4-b8ae-0210a454ea13: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:03Z WARNING 7f355389-b24e-4609-a495-d19e0f540d6c: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:50:03Z WARNING [32/64] 7f355389-b24e-4609-a495-d19e0f540d6c: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:04Z WARNING 83b481a9-366e-436c-82e3-1badf626c420: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:50:04Z WARNING [33/64] 83b481a9-366e-436c-82e3-1badf626c420: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:04Z INFO [34/64] 8a4db493-8987-4a35-9cb3-69c5c9dfe8b5: cophenetic index 754; 0.6 s; peak memory 213 MiB.
+2026-12-16T22:50:04Z WARNING 96db7dbc-4c00-4dae-8c38-310ea38c1ebd: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:50:04Z WARNING [35/64] 96db7dbc-4c00-4dae-8c38-310ea38c1ebd: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:04Z WARNING 98973b7a-7453-4f4a-b736-b645e760ec6d: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:50:04Z WARNING [36/64] 98973b7a-7453-4f4a-b736-b645e760ec6d: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:05Z INFO [37/64] 9aebbf54-495c-4560-97a2-1432c88e5c9a: cophenetic index 700; 0.7 s; peak memory 213 MiB.
+2026-12-16T22:50:06Z INFO [38/64] 9d9c12ed-2309-475f-b00c-140f955d20ee: cophenetic index 778; 0.7 s; peak memory 213 MiB.
+2026-12-16T22:50:06Z INFO [39/64] 9ff9af1c-6040-4b3a-bff0-d8a9d71a8c28: cophenetic index 754; 0.7 s; peak memory 213 MiB.
+2026-12-16T22:50:07Z WARNING a1f93cbf-fb83-4a02-a02b-e7b92d59fea0: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:50:07Z WARNING [40/64] a1f93cbf-fb83-4a02-a02b-e7b92d59fea0: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:07Z INFO [41/64] a405a593-3a9c-45d4-bc5e-f0bcba26929b: cophenetic index 754; 0.7 s; peak memory 213 MiB.
+2026-12-16T22:50:08Z INFO [42/64] a823e657-a832-433e-be06-04ce3d4fa5f6: cophenetic index 754; 0.6 s; peak memory 213 MiB.
+2026-12-16T22:50:09Z INFO [43/64] a86f316f-3abb-415b-9e06-6077de0838e9: cophenetic index 3054; 1.3 s; peak memory 213 MiB.
+2026-12-16T22:50:10Z INFO [44/64] a8b1dec5-3d7d-4b59-9f9e-df9c542ace9b: cophenetic index 720; 0.7 s; peak memory 213 MiB.
+2026-12-16T22:50:10Z WARNING ad753dd1-cd96-47c8-8e92-fe819b7912e7: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:50:10Z WARNING [45/64] ad753dd1-cd96-47c8-8e92-fe819b7912e7: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:11Z INFO [46/64] af23d1d6-6098-46b3-a696-efbe4fa3e0b6: cophenetic index 778; 0.7 s; peak memory 213 MiB.
+2026-12-16T22:50:13Z INFO [47/64] b0f6d29d-5cb9-4318-b60c-3e7a9394331c: cophenetic index 1504; 1.8 s; peak memory 213 MiB.
+2026-12-16T22:50:13Z INFO [48/64] b8e44933-afe2-41a1-bfd3-47683ee80493: cophenetic index 860; 0.6 s; peak memory 213 MiB.
+2026-12-16T22:50:14Z INFO [49/64] bd56c991-242e-470a-a591-ba933ba003bf: cophenetic index 862; 0.7 s; peak memory 213 MiB.
+2026-12-16T22:50:14Z WARNING be48d964-f725-45d9-b0dd-34e4f3d5bfee: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:50:14Z WARNING [50/64] be48d964-f725-45d9-b0dd-34e4f3d5bfee: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:14Z INFO [50/64] be48d964-f725-45d9-b0dd-34e4f3d5bfee: checkpointed 242311 new records.
+2026-12-16T22:50:14Z WARNING be970e81-00f6-447a-b563-7b7476221b29: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:50:14Z WARNING [51/64] be970e81-00f6-447a-b563-7b7476221b29: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:14Z WARNING bf9913d2-b4e7-462e-b071-07db3e4b1401: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:50:14Z WARNING [52/64] bf9913d2-b4e7-462e-b071-07db3e4b1401: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:15Z INFO [53/64] c6e2c04c-b9af-42df-851a-105518ae399a: cophenetic index 860; 0.7 s; peak memory 213 MiB.
+2026-12-16T22:50:16Z INFO [54/64] cd69c403-1e92-4384-921a-cd876d1f8310: cophenetic index 860; 0.6 s; peak memory 213 MiB.
+2026-12-16T22:50:16Z WARNING d6371e74-f295-4899-a6d3-b1b497898229: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:50:16Z WARNING [55/64] d6371e74-f295-4899-a6d3-b1b497898229: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:17Z INFO [56/64] dcc78fa9-7b88-4621-a912-662f13d6b043: cophenetic index 860; 0.7 s; peak memory 213 MiB.
+2026-12-16T22:50:17Z INFO [57/64] e10a8112-1ab2-40a8-a9ed-5334764e866e: cophenetic index 840; 0.7 s; peak memory 213 MiB.
+2026-12-16T22:50:18Z INFO [58/64] e69182a9-fc6e-43ad-9190-91aba9de3b85: cophenetic index 704; 0.6 s; peak memory 213 MiB.
+2026-12-16T22:50:19Z INFO [59/64] e86c5b6d-ed50-4550-b498-64ee91704404: cophenetic index 3054; 1.4 s; peak memory 213 MiB.
+2026-12-16T22:50:20Z WARNING f3090250-befe-4082-bb12-f573c798a3c2: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:50:20Z WARNING [60/64] f3090250-befe-4082-bb12-f573c798a3c2: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:20Z WARNING f72466ba-3e85-4fb2-a1b6-1cf51acff5ec: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:50:20Z WARNING [61/64] f72466ba-3e85-4fb2-a1b6-1cf51acff5ec: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:21Z INFO [62/64] f73d0bb3-32c1-4de8-9339-b02c38baa303: cophenetic index 3054; 1.2 s; peak memory 213 MiB.
+2026-12-16T22:50:22Z INFO [63/64] f9d98142-7687-4b00-9b14-31d87bcbd8d7: cophenetic index 754; 0.6 s; peak memory 213 MiB.
+2026-12-16T22:50:22Z WARNING fb7d2513-4b16-4fb6-a9d0-a51154ed3edd: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-16T22:50:22Z WARNING [64/64] fb7d2513-4b16-4fb6-a9d0-a51154ed3edd: leaving unrecorded for a later run to retry.
+2026-12-16T22:50:22Z INFO Wrote 242319 records to /tmp/derivatives/valid_nwb_file_to_cophenetic_index.zarr (35 new, 29 failed) in 0.6 min (peak memory 250 MiB).
+2026-12-16T22:50:22Z INFO Batch summary: considered=64 new=35 failed=29 left=0 stopped=none
+2026-12-16T22:50:22Z INFO Progress: 242,317 of 242,346 candidates recorded (100.0%).
